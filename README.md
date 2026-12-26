@@ -9,7 +9,6 @@
 ### 🚀 Hệ sinh thái dự án GP DIGITAL
 | Repository | Mô tả | Live |
 | --- | --- | --- |
-| **[GP-Digital](https://github.com/GiaPhat2104/GP-Digital)** | Portfolio chính thức của GP DIGITAL với Canvas 3D, đa ngôn ngữ `VI/EN/JA` & Trợ lý AI **Qdrant RAG** | — |
 | **[GP-Digital-AI-Hub](https://github.com/GiaPhat2104/GP-Digital-AI-Hub)** | Trung tâm trợ lý AI hoàn chỉnh tích hợp **Qdrant RAG + Gemini**, Knowledge Manager, Leads CRM & Analytics | [Live App](https://gp-digital-ai-hub-lfz9.vercel.app) |
 | **[GP-Commerce-Booking](https://github.com/GiaPhat2104/GP-Commerce-Booking)** | Nền tảng thương mại điện tử, giỏ hàng, đặt lịch tư vấn 1:1, tra cứu đơn & trang `/admin` bảo mật riêng | [Live App](https://gp-commerce-booking.vercel.app) |
 | **[GP-Smart-Workflow](https://github.com/GiaPhat2104/GP-Smart-Workflow)** | Dashboard KPI, Kanban Board, CRM Pipeline, báo cáo tự động (`3x`) & **Python Analytics Engine** | — |
